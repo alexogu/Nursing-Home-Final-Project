@@ -1,0 +1,5 @@
+model,cv_auc,test_auc,accuracy,precision,recall
+Baseline,0.5,0.5,0.543,0.543,1.0
+CON law only,0.517,0.543,0.543,0.543,1.0
+Logistic regression,0.755,0.766,0.691,0.692,0.776
+Random forest,0.764,0.771,0.7,0.716,0.742
